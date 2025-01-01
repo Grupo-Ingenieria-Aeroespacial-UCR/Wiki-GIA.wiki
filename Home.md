@@ -20,7 +20,6 @@ Este wiki está diseñado para ser un recurso vivo, por lo que te animamos a con
 
 
 ---
-## Repositorios de Proyectos
 
 ## Repositorios de Proyectos
 
@@ -43,3 +42,34 @@ El Grupo de Ingeniería Aeroespacial tiene múltiples proyectos que utilizan rep
 
 Recuerda que si no puedes acceder a alguno de los proyectos, es posible que no sean públicos. Contacta a la administración del GIA para solicitar acceso.
 
+---
+
+## Preguntas Frecuentes
+
+En este apartado, responderemos a las preguntas más comunes que surgen al interactuar con los repositorios del GIA.
+
+### ¿Qué es Git?
+
+Git es un sistema de control de versiones distribuido gratuito y de código abierto. Permite a los desarrolladores realizar un seguimiento de los cambios realizados en el código y colaborar de manera efectiva en proyectos.
+
+### ¿Cuál es la diferencia entre Git y GitHub?
+
+Git es el sistema de control de versiones, mientras que GitHub es una plataforma en la nube que utiliza Git para almacenar y gestionar proyectos. GitHub ofrece una interfaz gráfica para interactuar con los repositorios, así como una gran cantidad de características adicionales para la colaboración y el desarrollo de software.
+
+### ¿Cuáles son las alternativas a GitHub?
+
+Existen varias alternativas a GitHub, como GitLab, Bitbucket y Azure DevOps. Cada una tiene sus propias características y ventajas, sin embargo, en el caso del GIA, se selecciona GitHub por el soporte que tiene para cuentas gratuitas y sin fines de lucro.
+
+### ¿Cómo se hace un commit en Git?
+
+Para hacer un commit en Git, se utiliza el comando `git commit`. Sin embargo, en la [Guia de como hacer commits](guias/Commits.md)
+ se explica mas a detalle las diferentes formas de realizar commits.
+
+### ¿Qué es un pull request?
+
+Un pull request es una solicitud de cambios que se envía a un repositorio en GitHub. Permite a los desarrolladores revisar y discutir los cambios antes de aceptarlos. Los pull requests se pueden utilizar para solicitar retroalimentación, discutir cambios o para realizar revisiones de código.
+
+### ¿Cómo se hace un pull request?
+
+El metodo para crear pull request en los repositorios del GIA se encuentra en la [Guia de como hacer Pull Request](guias/PullRequest.md)
+.
