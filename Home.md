@@ -17,3 +17,29 @@ Este wiki está diseñado para ser un recurso vivo, por lo que te animamos a con
 ## Guias de Uso
 
 - [Commits](guias/Commits.md)
+
+
+---
+## Repositorios de Proyectos
+
+## Repositorios de Proyectos
+
+El Grupo de Ingeniería Aeroespacial tiene múltiples proyectos que utilizan repositorios de GitHub para facilitar la colaboración y el desarrollo conjunto. A continuación, encontrarás una lista de proyectos organizados por año. Ten en cuenta que algunos proyectos pueden no ser públicos. Si no tienes acceso, por favor contacta a la administración del GIA para ser agregado o agregada.
+
+### Proyectos 2023
+
+- **Proyecto X:** [Enlace al Proyecto X](https://github.com/tu_usuario/proyectoX)
+  - Descripción del Proyecto X.
+
+### Proyectos 2022
+
+- **Proyecto Y:** [Enlace al Proyecto Y](https://github.com/tu_usuario/proyectoY)
+  - Descripción del Proyecto Y.
+
+### Proyectos 2021
+
+- **Proyecto Z:** [Enlace al Proyecto Z](https://github.com/tu_usuario/proyectoZ)
+  - Descripción del Proyecto Z.
+
+Recuerda que si no puedes acceder a alguno de los proyectos, es posible que no sean públicos. Contacta a la administración del GIA para solicitar acceso.
+
