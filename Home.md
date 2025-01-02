@@ -18,6 +18,21 @@ Este wiki está diseñado para ser un recurso vivo, por lo que te animamos a con
 
 - [Commits](guias/Commits.md)
 
+---
+
+## Repositorios de Documentación
+
+El Grupo de Ingeniería Aeroespacial cuenta con varios repositorios dedicados a la documentación de proyectos. Estos repositorios están diseñados para facilitar el acceso a la información necesaria para el desarrollo y la colaboración en los proyectos del grupo, pero manteniendo privada la documentacion sensible de los mismos.
+
+- **Documentos ARLISS-2025:** [Enlace a los documentos de ARLISS 2025](https://github.com/Grupo-Ingenieria-Aeroespacial-UCR/ARLISS-2025-DOCS)
+  - Repositorio que contiene los reportes de los equipos para las diferentes etapas de ARLISS.
+
+- **IREC-General:** [Enlace a IREC-General](https://github.com/Grupo-Ingenieria-Aeroespacial-UCR/IREC-General)
+  - Repositorio que contiene la informacion pertinente International Rocket Engineering Competion.
+
+- **ARLISS-Competition-Docs:** [Enlace a las Documentos ARLISS](https://github.com/Grupo-Ingenieria-Aeroespacial-UCR/ARLISS-Competition-Docs)
+  - Repositorio publico que guarda los reportes de años previos de ARLISS, junto con su version traducida al ingles, de tal forma que se puedan utilizar como referencia para futuros proyectos.
+
 
 ---
 
@@ -25,22 +40,27 @@ Este wiki está diseñado para ser un recurso vivo, por lo que te animamos a con
 
 El Grupo de Ingeniería Aeroespacial tiene múltiples proyectos que utilizan repositorios de GitHub para facilitar la colaboración y el desarrollo conjunto. A continuación, encontrarás una lista de proyectos organizados por año. Ten en cuenta que algunos proyectos pueden no ser públicos. Si no tienes acceso, por favor contacta a la administración del GIA para ser agregado o agregada.
 
-### Proyectos 2023
+### Proyectos 2025
 
-- **Proyecto X:** [Enlace al Proyecto X](https://github.com/tu_usuario/proyectoX)
-  - Descripción del Proyecto X.
 
-### Proyectos 2022
 
-- **Proyecto Y:** [Enlace al Proyecto Y](https://github.com/tu_usuario/proyectoY)
-  - Descripción del Proyecto Y.
+### Proyectos 2024
 
-### Proyectos 2021
+- **ARLISS: Roverto:** [Enlace al repositorio para ARLISS:Roverto](https://github.com/Grupo-Ingenieria-Aeroespacial-UCR/ARLISS-2024-Roverto)
+  - :white_check_mark: Roverto es un proyecto completado que alberga el código y diseño final de Roverto, el rover utilizado en la competencia ARLISS 2024.
 
-- **Proyecto Z:** [Enlace al Proyecto Z](https://github.com/tu_usuario/proyectoZ)
-  - Descripción del Proyecto Z.
+### Proyectos sin año especifico
+
+- **Arrancon:** [Enlace al Proyecto Arrancon](https://github.com/Grupo-Ingenieria-Aeroespacial-UCR/arrancon)
+  - :o: (**En pausa**) Desarrollo de un sistema embebido capaz de medir aceleraciones en tiempo real, para ser utilizado en aplicaciones aeroespaciales y de investigación.
+
+- **Pikachu:** [Pikachu impactrueno](https://github.com/Grupo-Ingenieria-Aeroespacial-UCR/ARLISS-Pikachu)
+  - :curly_loop: (**En proceso**) Pikachu es un rover educativo de bajo costo diseñado para permitir a los estudiantes y entusiastas de la robótica probar y desarrollar código para la competencia ARLISS. Con un enfoque en la accesibilidad y la simplicidad, Pikachu busca proporcionar una plataforma asequible y fácil de usar para que los usuarios puedan aprender y experimentar con la programación de robots.
 
 Recuerda que si no puedes acceder a alguno de los proyectos, es posible que no sean públicos. Contacta a la administración del GIA para solicitar acceso.
+
+
+
 
 ---
 
@@ -71,5 +91,4 @@ Un pull request es una solicitud de cambios que se envía a un repositorio en Gi
 
 ### ¿Cómo se hace un pull request?
 
-El metodo para crear pull request en los repositorios del GIA se encuentra en la [Guia de como hacer Pull Request](guias/PullRequest.md)
-.
+El metodo para crear pull request en los repositorios del GIA se encuentra en la [Guia de como hacer Pull Request](guias/PullRequest.md).
