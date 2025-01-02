@@ -10,4 +10,4 @@
         <a href="https://www.instagram.com/giaucr/">Instagram</a>
     </p>
 </footer>
-![Logo del GIA](img/Logo_GIA.png)
+
