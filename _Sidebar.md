@@ -11,9 +11,9 @@ Sidebar
 
 ### Proyectos
 
-* [Proyectos 2023](#proyectos-2023)
-* [Proyectos 2022](#proyectos-2022)
-* [Proyectos 2021](#proyectos-2021)
+* [Proyectos 2025](#proyectos-2025)
+* [Proyectos 2024](#proyectos-2024)
+* [Proyectos sin año especifico](#proyectos-sin-año-especifico)
 
 ### Preguntas Frecuentes
 
