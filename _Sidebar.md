@@ -6,8 +6,15 @@ Sidebar
     + [Commits](guias/Commits.md)
     + [Pull Request](guias/PullRequest.md)
     + [Más guías](guias/)
+* [Documentacion](#documentacion)
 * [Proyectos](#proyectos)
 * [Preguntas Frecuentes](#preguntas-frecuentes)
+
+### Documentacion
+* [Documentos ARLISS 2025](#documentos-arliss-2025)
+* [Documentos IREC-General](#irec-general)
+* [Documentos previos de competencia ARLISS](#arliss-competition-docs)
+
 
 ### Proyectos
 
