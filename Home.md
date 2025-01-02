@@ -24,13 +24,13 @@ Este wiki está diseñado para ser un recurso vivo, por lo que te animamos a con
 
 El Grupo de Ingeniería Aeroespacial cuenta con varios repositorios dedicados a la documentación de proyectos. Estos repositorios están diseñados para facilitar el acceso a la información necesaria para el desarrollo y la colaboración en los proyectos del grupo, pero manteniendo privada la documentacion sensible de los mismos.
 
-- **Documentos ARLISS-2025:** [Enlace a los documentos de ARLISS 2025](https://github.com/Grupo-Ingenieria-Aeroespacial-UCR/ARLISS-2025-DOCS)
+- #### Documentos ARLISS-2025:  [Enlace a los documentos de ARLISS 2025](https://github.com/Grupo-Ingenieria-Aeroespacial-UCR/ARLISS-2025-DOCS)
   - Repositorio que contiene los reportes de los equipos para las diferentes etapas de ARLISS.
 
-- **IREC-General:** [Enlace a IREC-General](https://github.com/Grupo-Ingenieria-Aeroespacial-UCR/IREC-General)
+- #### IREC-General: [Enlace a IREC-General](https://github.com/Grupo-Ingenieria-Aeroespacial-UCR/IREC-General)
   - Repositorio que contiene la informacion pertinente International Rocket Engineering Competion.
 
-- **ARLISS-Competition-Docs:** [Enlace a las Documentos ARLISS](https://github.com/Grupo-Ingenieria-Aeroespacial-UCR/ARLISS-Competition-Docs)
+- #### ARLISS-Competition-Docs: [Enlace a las Documentos ARLISS](https://github.com/Grupo-Ingenieria-Aeroespacial-UCR/ARLISS-Competition-Docs)
   - Repositorio publico que guarda los reportes de años previos de ARLISS, junto con su version traducida al ingles, de tal forma que se puedan utilizar como referencia para futuros proyectos.
 
 
