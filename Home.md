@@ -17,6 +17,7 @@ Este wiki está diseñado para ser un recurso vivo, por lo que te animamos a con
 ## Guias de Uso
 
 - [[guias/howto_setupgit.md|Como configurar la computadora para usar git]]
+- [[Como configurar la computadora para usar git|guias/howto_setupgit.md]]
 - [Como hacer un commit y subir los cambios](guias/howto_clone.md)
 - [Como hacer un commit y subir los cambios](guias/howto_commit.md)
 - [Como hacer un commit y subir los cambios](guias/howto_issue.md)
