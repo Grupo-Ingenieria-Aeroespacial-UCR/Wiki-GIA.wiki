@@ -16,7 +16,7 @@ Este wiki está diseñado para ser un recurso vivo, por lo que te animamos a con
 ---
 ## Guias de Uso
 
-- [Commits](guias/Commits.md)
+- [Commits](guias/howto_commit.md)
 
 ---
 
