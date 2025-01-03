@@ -1,5 +1,5 @@
 
-# Bienvenidos al Wiki del Grupo de Ingeniería Aeroespacial
+# Wiki del Grupo de Ingeniería Aeroespacial
 
 Este es el punto de partida oficial para el wiki público del Grupo de Ingeniería Aeroespacial (GIA) de la Universidad de Costa Rica. Aquí encontrarás toda la información necesaria para navegar y utilizar eficientemente el GitHub del GIA, así como guías detalladas sobre nuestros proyectos.
 
@@ -9,18 +9,17 @@ Este es el punto de partida oficial para el wiki público del Grupo de Ingenier�
 - **Repositorios de Proyectos:** Información sobre los diferentes proyectos del GIA y cómo colaborar en ellos.
 - **Preguntas Frecuentes:** Respuestas a las preguntas más comunes que podrías tener al interactuar con nuestros repositorios.
 
-Este wiki está diseñado para ser un recurso vivo, por lo que te animamos a contribuir con tus propias experiencias y conocimientos para ayudar a otros en la comunidad.
+Este wiki está diseñado para ser un recurso vivo, por lo que es esperado que hayan errores. Cualquier contribucion o sugerencia lo puede hacer creando un issue en el repositorio del wiki [Issues para el wiki](https://github.com/Grupo-Ingenieria-Aeroespacial-UCR/Wiki-GIA/issues).
 
-¡Explora, aprende y contribuye!
 
 ---
 ## Guias de Uso
 
 - [[Como configurar la computadora para usar git|howto_setupgit]]
-- [Como hacer un commit y subir los cambios](howto_clone)
+- [Como clonar un repositorio](howto_clone)
 - [Como hacer un commit y subir los cambios](howto_commit)
-- [Como hacer un commit y subir los cambios](howto_issue)
-- [Como hacer un commit y subir los cambios](howto_pullrequest)
+- [Como crear un issue para generar un branch](howto_issue)
+- [Como hacer un pull request para entregar sus cambios](howto_pullrequest)
 
 ---
 
@@ -42,7 +41,7 @@ El Grupo de Ingeniería Aeroespacial cuenta con varios repositorios dedicados a 
 
 ## Repositorios de Proyectos
 
-El Grupo de Ingeniería Aeroespacial tiene múltiples proyectos que utilizan repositorios de GitHub para facilitar la colaboración y el desarrollo conjunto. A continuación, encontrarás una lista de proyectos organizados por año. Ten en cuenta que algunos proyectos pueden no ser públicos. Si no tienes acceso, por favor contacta a la administración del GIA para ser agregado o agregada.
+El Grupo de Ingeniería Aeroespacial tiene múltiples proyectos que utilizan repositorios de GitHub para facilitar la colaboración y el desarrollo conjunto. A continuación, encontrará una lista de proyectos organizados por año. Tenga en cuenta que algunos proyectos pueden no ser públicos. Si no tiene acceso, por favor contacte a la administración del GIA para ser agregado o agregada.
 
 ### Proyectos 2025
 
@@ -61,7 +60,7 @@ El Grupo de Ingeniería Aeroespacial tiene múltiples proyectos que utilizan rep
 - **Pikachu:** [Pikachu impactrueno](https://github.com/Grupo-Ingenieria-Aeroespacial-UCR/ARLISS-Pikachu)
   - :curly_loop: (**En proceso**) Pikachu es un rover educativo de bajo costo diseñado para permitir a los estudiantes y entusiastas de la robótica probar y desarrollar código para la competencia ARLISS. Con un enfoque en la accesibilidad y la simplicidad, Pikachu busca proporcionar una plataforma asequible y fácil de usar para que los usuarios puedan aprender y experimentar con la programación de robots.
 
-Recuerda que si no puedes acceder a alguno de los proyectos, es posible que no sean públicos. Contacta a la administración del GIA para solicitar acceso.
+Recuerde que si no puede acceder a alguno de los proyectos, es posible que no sean públicos. Contacte a la administración del GIA para solicitar acceso.
 
 
 
