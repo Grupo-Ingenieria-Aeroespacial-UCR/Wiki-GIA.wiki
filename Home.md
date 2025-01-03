@@ -18,9 +18,9 @@ Este wiki está diseñado para ser un recurso vivo, por lo que te animamos a con
 
 - [[Como configurar la computadora para usar git|howto_setupgit]]
 - [Como hacer un commit y subir los cambios](howto_clone)
-- [Como hacer un commit y subir los cambios](guias/howto_commit.md)
-- [Como hacer un commit y subir los cambios](guias/howto_issue.md)
-- [Como hacer un commit y subir los cambios](guias/howto_pullrequest.md)
+- [Como hacer un commit y subir los cambios](howto_commit)
+- [Como hacer un commit y subir los cambios](howto_issue)
+- [Como hacer un commit y subir los cambios](howto_pullrequest)
 
 ---
 

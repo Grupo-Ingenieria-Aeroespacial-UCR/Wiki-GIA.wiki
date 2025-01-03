@@ -1,11 +1,13 @@
 Sidebar
 ### Navegación
 
-* [Inicio](Home.md)
-* [Guías](guias/)
-    + [Commits](guias/Commits.md)
-    + [Pull Request](guias/PullRequest.md)
-    + [Más guías](guias/)
+* [Inicio](Home)
+* Guías:
+    + [Como configurar git](howto_setupgit)
+    + [Como clonar un repo](howto_clone)
+    + [Commits](howto_clone)
+    + [Pull Request](howto_pullrequest)
+    + [Como hacer un issue](howto_issue)
 * [Documentacion](#documentacion)
 * [Proyectos](#proyectos)
 * [Preguntas Frecuentes](#preguntas-frecuentes)
