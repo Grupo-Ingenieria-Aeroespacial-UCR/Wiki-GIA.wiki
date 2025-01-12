@@ -8,18 +8,37 @@ Este es el punto de partida oficial para el wiki público del Grupo de Ingenier�
 - **Guías de Uso:** Aprende a usar GitHub de manera efectiva con nuestras detalladas guías paso a paso.
 - **Repositorios de Proyectos:** Información sobre los diferentes proyectos del GIA y cómo colaborar en ellos.
 - **Preguntas Frecuentes:** Respuestas a las preguntas más comunes que podrías tener al interactuar con nuestros repositorios.
+- **Conceptos y Definiciones:** Los conceptos y definiciones importantes en el desarrollo de proyectos en el GIA.
 
 Este wiki está diseñado para ser un recurso vivo, por lo que es esperado que hayan errores. Cualquier contribucion o sugerencia lo puede hacer creando un issue en el repositorio del wiki [Issues para el wiki](https://github.com/Grupo-Ingenieria-Aeroespacial-UCR/Wiki-GIA/issues).
 
+---
+## Conceptos y Definiciones
+
+En esta sección, se presentan breves explicaciones y definiciones de conceptos importantes en el desarrollo de proyectos en el GIA. Estos conceptos son fundamentales para entender el por qué de las decisiones y el cómo de los proyectos.
+
+### Ingenieria de Sistemas
+- [Que son los requermientos y como se redactan](concept_requerimientos)
 
 ---
-## Guias de Uso
 
-- [[Como configurar la computadora para usar git|howto_setupgit]]
+## Guías de Uso
+
+En esta sección, encontrarás guías de uso para herramientas importantes que utilizamos en el GIA. A continuación, se listan las disponibles:
+
+### GitHub
+
+- [Como configurar la computadora para usar git](howto_setupgit)
 - [Como clonar un repositorio](howto_clone)
 - [Como hacer un commit y subir los cambios](howto_commit)
 - [Como crear un issue para generar un branch](howto_issue)
 - [Como hacer un pull request para entregar sus cambios](howto_pullrequest)
+
+
+### VSCode
+
+
+### Obsidian
 
 ---
 
@@ -45,7 +64,8 @@ El Grupo de Ingeniería Aeroespacial tiene múltiples proyectos que utilizan rep
 
 ### Proyectos 2025
 
-
+- **Hiladora:** [Enlace al repositorio para la Hiladora](https://github.com/Grupo-Ingenieria-Aeroespacial-UCR/IREC-Hiladora)
+  - :curly_loop: (**En proceso**)  Hiladora es un proyecto completado que alberga el diseño y el código fuente de la Hiladora, una herramienta que es capaz fabricar tubos de fibra de carbono.
 
 ### Proyectos 2024
 

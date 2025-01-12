@@ -2,12 +2,15 @@ Sidebar
 ### Navegación
 
 * [Inicio](Home)
-* Guías:
-    + [Como configurar git](howto_setupgit)
-    + [Como clonar un repo](howto_clone)
-    + [Commits](howto_clone)
-    + [Pull Request](howto_pullrequest)
-    + [Como hacer un issue](howto_issue)
+* Conceptos:
+    + [Requerimientos](concept_requerimientos)
+* [Guías](#guias-de-uso):
+    + [GitHub](#github):
+        + [Como configurar git](howto_setupgit)
+        + [Como clonar un repo](howto_clone)
+        + [Commits](howto_clone)
+        + [Pull Request](howto_pullrequest)
+        + [Como hacer un issue](howto_issue)
 * [Documentacion](#documentacion)
 * [Proyectos](#proyectos)
 * [Preguntas Frecuentes](#preguntas-frecuentes)
