@@ -15,6 +15,53 @@
 6. Dentro de la carpeta del proyecto se crea  un archivo Readme.md, el proyecto de OpenRocket y opcional una imagen con un logo que represente la misión en formato png.
 7. Una vez que tenga listo el documento Readme y el proyecto, de acuerdo a las restricciones, realice un pull request de su fork, al repositorio central en la organización del GIA en GitHub. 
 
+## Requerimientos:
+
+Los requerimientos cambian si la categoria es general o de certificados.
+
+### Categoria General
+El diseño debe cumplir con:
+   - Impulso total menor a $5120Ns$
+   - Dos etapas
+   - Electrónica
+   - Sistema de recuperación en ambas etapas
+   - Descender a menos de 7m/s
+
+El readme debe contar con:
+   - Lista de materiales
+   - Estimación de costos
+   - Especificaciones de la electrónica de vuelo seleccionada
+### Categoria Certificados
+
+El diseño debe cumplir con:
+   - Sin restricciones de impulso
+   - Dos etapas
+   - Electrónica
+   - Sistema de recuperación en ambas etapas
+   - Descender a menos de 7m/s
+
+El readme debe contar con:
+   - Lista de materiales
+   - Estimación de costos
+   - Especificaciones de la electrónica de vuelo seleccionada
+
+
+### Informacion adicional
+Puede usar las siguientes paginas para referencia:
+
+- [Wildman Rocketry: Componentes generales](https://wildmanrocketry.com/)
+- [Apogee Rockets: Componentes generales](https://www.apogeerockets.com/)
+- [Madcow Rocketry: Componentes generales](https://www.madcowrocketry.com/)
+- [LOC Precision: fuselajes](https://locprecision.com/)
+- [Fruity Chutes: Paracaidas](https://fruitychutes.com/)
+- [The Rocketman: Paracaidas](https://the-rocketman.com/chutes-html/)
+- [Mach1 Rocketry: Fuselajes](https://www.mach1rocketry.com)
+- [Aerotech Motors: Motores](https://aerotech-rocketry.com)
+
+**No hace falta que contacten a las tiendas para cotizar**
+
+
+
 ## Calificacion general
 
 Cada diseño se evaluará usando la siguiente ecuación:
@@ -59,7 +106,8 @@ En la imagena a continuacion se resalta en rojo la masa util del cohete de ejemp
 En la imagen anterior, se puede observar en el recuadero verde que la masa util del ejemplo es de 0.95 kg. Por lo tanto, en este caso $n=9.5$.
 
 ---
-## Indicaciones detalladas
+
+# Indicaciones detalladas
 Para entregar el proyecto de OpenRocket, se requiere que siga los siguientes pasos:
 
 ## Paso 1: Crear un issue en GitHub
