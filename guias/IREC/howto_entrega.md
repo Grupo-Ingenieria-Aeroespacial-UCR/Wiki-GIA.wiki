@@ -34,11 +34,11 @@ Para entregar el proyecto de OpenRocket, se requiere que siga los siguientes pas
 3. Una vez creado el issue has click donde dice: **Create a branch** 
    1. **NOTA:** En caso de que ya tenga un branch creado, pase al [Paso 2: Clonar el repositorio y trabajar en el branch](#paso-2-clonar-el-repositorio-y-trabajar-en-el-branch)
 
-![Como crear un branch](img/crear_branch_issue.png)
+[[img/crear_branch_issue.png]]
 
 6. En la ventana que sale presion **Create branch**
 
-![Como crear un branch](crear_branch_boton.png)
+[[img/crear_branch_boton.png]]
 
 
 ## Paso 2: Clonar el repositorio y trabajar en el branch
@@ -51,19 +51,19 @@ Para clonar el repositorio hay multiples opciones, en este caso se explicara usa
 2. Abre la aplicacion de GitHub Desktop.
 3. Asegurese de que la apliacion este usando su cuenta registrada en el repositorio del GIA.
 4. Haga click en el boton de **Current repository** o **Repositorio actual**.
-   ![Repositorio actual](github_dk_repo_actual.png)
+   [[img/github_dk_repo_actual.png]]
 5. Selecciona el boton **Add** o **Agregar** y despues **Clone repository** o **Clonar repositorio**.
-   ![Clonar repositorio](github_dk_clonar_repo.png)
+   [[img/github_dk_clonar_repo.png]]
 6. En la ventana que aparece para clonar repositorios, seleccione la pestaña de **URL**:
-   ![Clonar repositorio](github_dk_url.png)
+   [[img/github_dk_url.png]]
 7. Abra en el navegador la pagina del repositiorio que quiere clonar, en este caso el [Repositorio para IREC-General](https://github.com/Grupo-Ingenieria-Aeroespacial-UCR/IREC-General).
 8. Dele click al boton verde **Code** y copie el **URL** de la pestana **HTTPS**
-![URL para clonar el repositorio](github_wb_url_clone.png)
+[[img/github_wb_url_clone.png]]
 9. Vuelva **GitHub Desktop** y pegue el **URL** que copio de la pagina web en la casilla de la ventana que se abrio:
-![Casilla para clonar el repo](github_dk_pegar_url.png)
+[[img/github_dk_pegar_url.png]]
 10. Haz clic en el boton **Clone** para clonar el repo.
 11. Una vez clonado el repositorio, presione el boton **Current branch** o **Rama actual** y seleccione de la lista el branch que le corresponde a su proyecto. En caso de que no salga su branch, verifique haya realizado el punto 5 del [Paso 1: Crear un issue en GitHub](#paso-1-crear-un-issue-en-github).
-![Lista para cambiar branch](github_dk_cambiar_branch.png)
+[[img/github_dk_cambiar_branch.png]]
 12. En caso de que su branch siga sin aparecer, dele click al boton que dice **Fetch origin** resaltado con azul en la imagen anterior y repita el punto anterior.
 13. El boton de **Current branch** ahora deberia contener su rama de trabajo.
 
@@ -72,7 +72,7 @@ Para clonar el repositorio hay multiples opciones, en este caso se explicara usa
 1. Instala Git CLI de la pagina web [link](https://git-scm.com/downloads).
 2. Abre el explorador de archivos y abre la carpeta donde quiere tener los repositorios.
 3. Presiona **Shift+Click Derecho** en el explorador de archivos y selecciona **Abrir una terminal aqui**
-![Abrir terminal](git_cli_abrir.png)
+[[img/Abrir terminal](git_cli_abrir.png]]
 4. Escribe el comando `git clone <url-del-repositorio>` y presiona enter.
 Por ejemplo, si deseas clonar el repositorio [https://github.com/Grupo-Ingenieria-Aeroespacial-UCR/IREC-General](https://github.com/Grupo-Ingenieria-Aeroespacial-UCR/IREC-General), el comando seria `git clone https://github.com/Grupo-Ingenieria-Aeroespacial-UCR/IREC-General`
 5. Para cambiar al directorio del repositorio recien clonado, escribe el comando `cd <nombre de la nueva carpeta>` y presiona enter. En este caso seria `cd IREC-General`
