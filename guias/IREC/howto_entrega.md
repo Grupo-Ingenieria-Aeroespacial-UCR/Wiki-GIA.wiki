@@ -15,6 +15,48 @@
 6. Dentro de la carpeta del proyecto se crea  un archivo Readme.md, el proyecto de OpenRocket y opcional una imagen con un logo que represente la misión en formato png.
 7. Una vez que tenga listo el documento Readme y el proyecto, de acuerdo a las restricciones, realice un pull request de su fork, al repositorio central en la organización del GIA en GitHub. 
 
+## Calificacion general
+
+Cada diseño se evaluará usando la siguiente ecuación:
+
+```math
+Puntaje = {Apogeo}_{Sutainer}*(3-e^{\frac{-n}{3}}-\frac{Isp}{4000})
+```
+
+Donde:
+El apogeo es la altura máxima del sustainer en metros.
+“n” es un factor de masa, el cual se calcula dividiendo la carga útil (${m}_{util}$) en kg, sin contar la **telemetría**, por un factor de 0.100:
+	
+```math
+n = \frac{{m}_{util}}{0.100}
+```
+Finalmente el Isp es el impulso total sumado de ambas etapas.
+
+## Calificacion certificados
+
+Cada diseño se evaluará usando la siguiente ecuación:
+
+```math
+Puntaje_{certi} = {Apogeo}_{Sutainer}*\left(3-e^{\frac{-n}{3}}-\frac{Isp}{4000}\right)+t_{apogeo}*\left( 2-e^{\frac{-M_{number}}{2}}\right)
+```
+
+Donde:
+El apogeo es la altura máxima del sustainer en metros.
+El tiempo al apogeo es $t_{apogeo}$ en segundos y $M_{number}$ es el numero Mach maximo.
+La variable $n$ es un factor de masa, el cual se calcula dividiendo la carga útil (${m}_{util}$) en kg, sin contar la **telemetría**, por un factor de 0.100:
+	
+```math
+n = \frac{{m}_{util}}{0.100}
+```
+Finalmente el Isp es el impulso total sumado de ambas etapas.
+
+## Ejemplo de carga util
+
+En la imagena a continuacion se resalta en rojo la masa util del cohete de ejemplo. El cual se ubica en la seccion superior del cohete, en este caso llamada **payload section** la cual esta resalta en morado.
+
+[[img/masa_util.png]]
+
+En la imagen anterior, se puede observar en el recuadero verde que la masa util del ejemplo es de 0.95 kg. Por lo tanto, en este caso $n=9.5$.
 
 ---
 ## Indicaciones detalladas
