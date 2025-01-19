@@ -27,7 +27,7 @@ Para entregar el proyecto de OpenRocket, se requiere que siga los siguientes pas
 
 2. Haz clic en el boton "New issue" en la esquina superior derecha de la pantalla.
 
-![Boton para crear un issue](/guias/img/issue_crear.png)
+[[guias/img/issue_crear.png]]
  
 3. En el campo de descripcion, escribe un breve resumen del proyecto incluyendo el nombre de las personas participantes.
 4. Haz clic en "Submit new issue" para crear el issue.
