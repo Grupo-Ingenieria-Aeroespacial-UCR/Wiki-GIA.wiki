@@ -72,7 +72,7 @@ Para clonar el repositorio hay multiples opciones, en este caso se explicara usa
 1. Instala Git CLI de la pagina web [link](https://git-scm.com/downloads).
 2. Abre el explorador de archivos y abre la carpeta donde quiere tener los repositorios.
 3. Presiona **Shift+Click Derecho** en el explorador de archivos y selecciona **Abrir una terminal aqui**
-[[img/Abrir terminal](git_cli_abrir.png]]
+[[img/git_cli_abrir.png]]
 4. Escribe el comando `git clone <url-del-repositorio>` y presiona enter.
 Por ejemplo, si deseas clonar el repositorio [https://github.com/Grupo-Ingenieria-Aeroespacial-UCR/IREC-General](https://github.com/Grupo-Ingenieria-Aeroespacial-UCR/IREC-General), el comando seria `git clone https://github.com/Grupo-Ingenieria-Aeroespacial-UCR/IREC-General`
 5. Para cambiar al directorio del repositorio recien clonado, escribe el comando `cd <nombre de la nueva carpeta>` y presiona enter. En este caso seria `cd IREC-General`
