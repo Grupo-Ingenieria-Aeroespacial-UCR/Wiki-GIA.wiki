@@ -10,8 +10,8 @@
    - [Basics of OpenRocket](https://www.youtube.com/watch?v=z16_uUnMarE)
    - [Video extra](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
 3. Cree un Issue en el repositorio de la competencia interna. Los pasos estan en la seccion de [Indicaciones detalladas](#indicaciones-detalladas)
-4. Clone el repositorio que está en su área personal
-5. En el fork, dentro de la carpeta 2025/Competencia_Interna/General cree una carpeta con el nombre del proyecto.
+4. Clone el repositorio que está en su área personal y cambie a su rama de trabajo. No entrege en el main
+5. En el repositorio local, dentro de la carpeta 2025/Competencia_Interna/General cree una carpeta con el nombre del proyecto.
 6. Dentro de la carpeta del proyecto se crea  un archivo Readme.md, el proyecto de OpenRocket y opcional una imagen con un logo que represente la misión en formato png.
 7. Una vez que tenga listo el documento Readme y el proyecto, de acuerdo a las restricciones, realice un pull request de su fork, al repositorio central en la organización del GIA en GitHub. 
 
@@ -27,7 +27,7 @@ Para entregar el proyecto de OpenRocket, se requiere que siga los siguientes pas
 
 2. Haz clic en el boton "New issue" en la esquina superior derecha de la pantalla.
 
-![Boton para crear un issue](issue_crear.png)
+![Boton para crear un issue](../img/issue_crear.png)
  
 3. En el campo de descripcion, escribe un breve resumen del proyecto incluyendo el nombre de las personas participantes.
 4. Haz clic en "Submit new issue" para crear el issue.
