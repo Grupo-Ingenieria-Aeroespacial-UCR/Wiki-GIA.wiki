@@ -34,7 +34,7 @@ Para entregar el proyecto de OpenRocket, se requiere que siga los siguientes pas
 3. Una vez creado el issue has click donde dice: **Create a branch** 
    1. **NOTA:** En caso de que ya tenga un branch creado, pase al [Paso 2: Clonar el repositorio y trabajar en el branch](#paso-2-clonar-el-repositorio-y-trabajar-en-el-branch)
 
-![Como crear un branch](crear_branch_issue.png)
+![Como crear un branch](img/crear_branch_issue.png)
 
 6. En la ventana que sale presion **Create branch**
 
