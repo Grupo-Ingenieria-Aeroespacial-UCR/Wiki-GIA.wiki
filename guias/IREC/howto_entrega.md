@@ -82,13 +82,29 @@ Por ejemplo, si deseas clonar el repositorio [https://github.com/Grupo-Ingenieri
 
 Una vez que tiene el repositorio clonado y ha confirmado que se encuentra trabajando en su rama, puede proceder agregar sus archivos en caso de que los haya terminado previamente o incluso empezar a trabajarlos.
 
+### Commit GitHub Desktop
 
+1. Abre la aplicacion de GitHub Desktop.
+2. Selecciona el repositorio que deseas commitar en la lista de la izquierda.
+3. Haz clic en el boton "Commit" en la esquina superior derecha de la pantalla.
+4. Selecciona los archivos o carpetas que deseas agregar al commit.
+5. Escribe un mensaje de commit en el campo de texto.
+6. Haz clic en el boton "Commit" para crear el commit.
 
+### Commit Git CLI
 
+1. Instala Git CLI de la pagina web [link](https://git-scm.com/downloads).
+2. Abre el explorador de archivos y abre la carpeta donde quiere tener los repositorios.
+3. Presiona **Shift+Click Derecho** en el explorador de archivos y selecciona **Abrir una terminal aqui**
+[[img/git_cli_abrir.png]]
+4. Escribe el comando `git add <nombre-del-archivo-o-carpeta>` para agregar los cambios al staging. Puedes reemplazar `<nombre-del-archivo-o-carpeta>` con el nombre del archivo o carpeta que deseas agregar.
+5. Escribe el comando `git commit -m "Mensaje de commit"` para crear un commit con el mensaje que desees.
+6. Presiona Enter para crear el commit.
 
 
 
 ## Paso 4: Crear un Pull Request y entregar los resultados
 
+[Como hacer un pull request para entregar sus cambios](howto_pullrequest)
 
 
